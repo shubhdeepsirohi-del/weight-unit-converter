@@ -27,6 +27,6 @@ gcc converter.c -o converter
 
 ## About the builder
 
-I'm building practical automation systems for service businesses using tools such as Botpress, Make, Airtable, Google Calendar, and WhatsApp. My focus is reducing repetitive administrative work and making appointment workflows easier to manage.
+I build practical customer communication and workflow automation for service businesses. My focus is reducing repetitive administrative work and making appointment journeys easier to manage.
 
 This repository is an early programming project and is kept public to show the foundations behind that journey.
